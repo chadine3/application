@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Foundry>
+<VM>
+<VMId type="string">52 66 4a 12 87 5a d3 5a-15 21 51 a2 e5 5c 3d 17</VMId>
+<ClientMetaData>
+<clientMetaDataAttributes/>
+<HistoryEventList/></ClientMetaData>
+<vmxPathName type="string">IOU.vmx</vmxPathName></VM></Foundry>
